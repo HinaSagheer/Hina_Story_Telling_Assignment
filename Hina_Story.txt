@@ -1,0 +1,5 @@
+I analyzed a housing dataset containing information on property prices, areas, and number of bedrooms. The average price was approximately ₹4.76 million, with a wide range from ₹1.75 million to ₹13.3 million, indicating significant diversity in property values. The high standard deviation (₹1.87 million) and right-skewed distribution suggest a few high-priced outliers inflating the average.
+
+The average area was around 5,150 sq ft, but it varied greatly—from 1,650 sq ft to 16,200 sq ft, again showing a broad spectrum in house sizes. Most homes had 2–3 bedrooms, with 3 being the most common, and the data distribution showed moderate skewness. The relationship between price and area indicates that larger houses generally cost more, although factors like location, furnishing status, and amenities also likely influence pricing.
+
+Overall, the dataset reflects a diverse and semi-luxurious housing market with both compact and expansive homes, and several premium properties significantly affecting the pricing trends.
